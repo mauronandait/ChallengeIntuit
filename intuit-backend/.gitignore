@@ -1,0 +1,39 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.bak
+*.ncb
+*.pdb
+*.obj
+*.exe
+*.dll
+*.lib
+*.ilk
+*.aps
+*.bsc
+*.sbr
+*.tlb
+*.tlh
+*.tmp
+*.log
+*.rpt
+*.pch
+*.ipch
+
+# Build output
+[Dd]ebug/
+[Rr]elease/
+bin/
+obj/
+logs/
+
+# NuGet packages
+packages/
+*.nupkg
+
+# Resharper
+*.DotSettings.user
+
+# Other
+Thumbs.db
